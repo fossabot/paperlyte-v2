@@ -4,6 +4,7 @@
  * TODO: Update these values with your actual company information
  */
 
+/** Company identity and contact details used across legal pages and the footer. */
 export interface CompanyConfig {
   name: string
   legalName: string
